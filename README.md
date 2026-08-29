@@ -35,7 +35,7 @@
 
 ```bash
 # 1. Clonar el repositorio
-git clone https://github.com/jacksonnarvaezmina/purik.git
+git clone https://github.com/fardell/purik.git
 cd purik
 
 # 2. Instalar dependencias
